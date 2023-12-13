@@ -1,6 +1,6 @@
 💡这是一个关于Linkco框架的使用介绍说明。
 
-<img src=https://i.postimg.cc/RF2gpKSG/Xnip2023-09-27-09-20-36.png width=250 height=190  />
+<img src=https://s11.ax1x.com/2023/12/13/pifyxWd.png width=300 height=150  />
 
 ⛓️Linkco框架提供了一套丰富的功能和插件，以帮助您开发和定制各种应用程序。
 ## 当前支持的功能
